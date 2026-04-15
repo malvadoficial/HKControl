@@ -1,0 +1,371 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		03C34798C5DBD90ECA890DD3 /* ControlView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 716A2D246466D85AFF1C4BA6 /* ControlView.swift */; };
+		4B386A7B7DC6FE96716C0FA8 /* PresetStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28FCE62C9B7F34A361FD567C /* PresetStore.swift */; };
+		55CE054476E16FD6A306D88B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52477B978A1A14F404A9F0C2 /* SettingsView.swift */; };
+		9A0A9CF2AD6D3BF6740A0338 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB688F7B87B58FA9DD35C16D /* RootView.swift */; };
+		D7B69C8077BA5A513B0FE68D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FAFC2CB2C5F7BB559D96E604 /* Assets.xcassets */; };
+		DD7603C774600F07E1441765 /* AmplifierPreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03766D4E19CB6D0C66D21775 /* AmplifierPreset.swift */; };
+		EABE0F2478F48392A5938842 /* CoreMIDI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E00E168CCF5C1555E4DA624B /* CoreMIDI.framework */; };
+		EE4B81C352DEF94CE9B52987 /* MIDIManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5431EA0636223DFB44B5B0EB /* MIDIManager.swift */; };
+		F8175B5BE11FE57670F29306 /* HKControlApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F93612C21362A50F9FCA591 /* HKControlApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		03766D4E19CB6D0C66D21775 /* AmplifierPreset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AmplifierPreset.swift; sourceTree = "<group>"; };
+		0F93612C21362A50F9FCA591 /* HKControlApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HKControlApp.swift; sourceTree = "<group>"; };
+		28FCE62C9B7F34A361FD567C /* PresetStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresetStore.swift; sourceTree = "<group>"; };
+		52477B978A1A14F404A9F0C2 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		5431EA0636223DFB44B5B0EB /* MIDIManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIDIManager.swift; sourceTree = "<group>"; };
+		716A2D246466D85AFF1C4BA6 /* ControlView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlView.swift; sourceTree = "<group>"; };
+		A36E31047B56FE9D841DDAAE /* HKControl.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HKControl.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB688F7B87B58FA9DD35C16D /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		E00E168CCF5C1555E4DA624B /* CoreMIDI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMIDI.framework; path = System/Library/Frameworks/CoreMIDI.framework; sourceTree = SDKROOT; };
+		FAFC2CB2C5F7BB559D96E604 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C7C60027F4E5C156549362BC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EABE0F2478F48392A5938842 /* CoreMIDI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1FB35B244BAFD66F15BCF83C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A36E31047B56FE9D841DDAAE /* HKControl.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		330C714A43C5EFEAA7111429 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E00E168CCF5C1555E4DA624B /* CoreMIDI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		59A9033D10C9BB1A83A99C68 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				FAFC2CB2C5F7BB559D96E604 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		76BD53D6E6696D6556F0267A /* HKControl */ = {
+			isa = PBXGroup;
+			children = (
+				03766D4E19CB6D0C66D21775 /* AmplifierPreset.swift */,
+				716A2D246466D85AFF1C4BA6 /* ControlView.swift */,
+				0F93612C21362A50F9FCA591 /* HKControlApp.swift */,
+				5431EA0636223DFB44B5B0EB /* MIDIManager.swift */,
+				28FCE62C9B7F34A361FD567C /* PresetStore.swift */,
+				BB688F7B87B58FA9DD35C16D /* RootView.swift */,
+				52477B978A1A14F404A9F0C2 /* SettingsView.swift */,
+			);
+			name = HKControl;
+			path = Sources/HKControl;
+			sourceTree = "<group>";
+		};
+		BD15E8ED1B46263CFB9FC57A = {
+			isa = PBXGroup;
+			children = (
+				76BD53D6E6696D6556F0267A /* HKControl */,
+				59A9033D10C9BB1A83A99C68 /* Resources */,
+				330C714A43C5EFEAA7111429 /* Frameworks */,
+				1FB35B244BAFD66F15BCF83C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		49BD367444BCA0C097F1BF43 /* HKControl */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A5787806165B826B3E3B25A1 /* Build configuration list for PBXNativeTarget "HKControl" */;
+			buildPhases = (
+				FCCB6DA12D14904EF58AC6C8 /* Sources */,
+				7E6119FC9E5CCCC9212E9CE7 /* Resources */,
+				C7C60027F4E5C156549362BC /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HKControl;
+			packageProductDependencies = (
+			);
+			productName = HKControl;
+			productReference = A36E31047B56FE9D841DDAAE /* HKControl.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5F2421C85387D09870DBE7C7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2640;
+				TargetAttributes = {
+					49BD367444BCA0C097F1BF43 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 605F366E3A15A6703D6DA752 /* Build configuration list for PBXProject "HKControl" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = BD15E8ED1B46263CFB9FC57A;
+			minimizedProjectReferenceProxies = 1;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				49BD367444BCA0C097F1BF43 /* HKControl */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7E6119FC9E5CCCC9212E9CE7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D7B69C8077BA5A513B0FE68D /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FCCB6DA12D14904EF58AC6C8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DD7603C774600F07E1441765 /* AmplifierPreset.swift in Sources */,
+				03C34798C5DBD90ECA890DD3 /* ControlView.swift in Sources */,
+				F8175B5BE11FE57670F29306 /* HKControlApp.swift in Sources */,
+				EE4B81C352DEF94CE9B52987 /* MIDIManager.swift in Sources */,
+				4B386A7B7DC6FE96716C0FA8 /* PresetStore.swift in Sources */,
+				9A0A9CF2AD6D3BF6740A0338 /* RootView.swift in Sources */,
+				55CE054476E16FD6A306D88B /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2185D867388F4BAFD98BF5EF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rives.hkcontrol;
+				PRODUCT_NAME = HKControl;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		62522C431AFDA9D0BFCC7AE1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEAD_CODE_STRIPPING = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = HKControl;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rives.hkcontrol;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		84C4242AC1ED3F9651D815CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rives.hkcontrol;
+				PRODUCT_NAME = HKControl;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		9D7323D7C287E3D0B1CDBCEB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEAD_CODE_STRIPPING = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = HKControl;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rives.hkcontrol;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		605F366E3A15A6703D6DA752 /* Build configuration list for PBXProject "HKControl" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2185D867388F4BAFD98BF5EF /* Debug */,
+				84C4242AC1ED3F9651D815CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A5787806165B826B3E3B25A1 /* Build configuration list for PBXNativeTarget "HKControl" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				62522C431AFDA9D0BFCC7AE1 /* Debug */,
+				9D7323D7C287E3D0B1CDBCEB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5F2421C85387D09870DBE7C7 /* Project object */;
+}
